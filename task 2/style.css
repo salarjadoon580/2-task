@@ -1,0 +1,235 @@
+* {
+    font-family: system-ui;
+}
+
+
+* p {
+    font-weight: 100px;
+    font-size: 32px;
+
+}
+.h11 {
+    letter-spacing: 6px;
+    font-weight: 600;
+}
+.enjoy {
+    font-weight: 150;
+    letter-spacing: 3.5x;
+}
+
+.main {
+    display: flex;
+    width: 100%;
+    height: 400px;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+
+.head {
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+    
+}
+
+.head img {
+    width: 50%;
+}
+
+.main h1 {
+    text-align: center;
+    height: 5px;
+    font-size: 26px;
+    letter-spacing: 4px;
+    font-family: system-ui;
+
+}
+
+.p1 {
+    font-size: 26px;
+    font-weight: 400px;
+
+}
+
+.main p {
+    text-align: center;
+    color: grey;
+}
+
+.inmain img {
+    width: 35%;
+    padding: 8px;
+    transition: 0.4s ease;
+}
+
+.main img:hover {
+    transform: scale(1.1);
+}
+
+.inmain {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main2 img {
+    width: 100%;
+    transition: 0.4s ease;
+}
+
+.main2 {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+   margin-top: 50px;
+    width: 40%;
+}
+
+.main22 {
+
+    width: 100%;
+    height: 900px;
+    margin-top: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.head22 {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    font-family: sans-serif;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.head22 img {
+    width: 40%;
+    transition: 0.4s ease;
+}
+
+.head22 img:hover {
+    transform: scale(1.1);
+}
+
+.head22 p {
+    line-height: 5px;
+    color: grey;
+}
+
+.head222 {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+}
+
+.head222 p {
+    line-height: 5px;
+    color: grey;
+}
+
+.head222 img {
+    width: 40%;
+}
+
+.head222 img:hover {
+    transform: scale(1.1);
+    transition: 0.4s ease;
+}
+
+.main33 {
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    margin-top: 110px;
+}
+
+.head33 {
+    width: 40%;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.head33 img {
+    width: 100%;
+}
+
+.head33 img:hover {
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
+
+.head333 {
+    width: 40%;
+    align-items: center;
+    justify-content: 50%;
+    text-align: center;
+}
+
+.head333 img {
+    width: 100%;
+}
+
+.head333 img:hover {
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
+
+.head333 p {
+    line-height: 5px;
+    color: grey;
+}
+
+.main4 {
+    width: 100%;
+    height: 300px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.main4 a {
+    text-decoration: none;
+
+}
+
+.main4 img:hover {
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
+.main4 img{
+    width: 9%;
+}
+
+.main4 h2 {
+    font-weight: 450;
+    letter-spacing: 0.5px;
+    font-size: 26px;
+}
+
+.para {
+    font-size: 21px;
+
+}
+
+.head4 img {
+    width: 15%;
+    padding: 6px;
+}
+
+.head4 img:hover {
+    transition: 0.4s ease;
+    transform: scale(1.1);
+}
